@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tambah Laporan - Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="beranda.html" class="logo">Lost & Found</a>
+
+        <div class="search-box">
+            <input type="text" placeholder="Telusuri......">
+            <span>🔍</span>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="beranda.html" class="nav-link">Beranda</a>
+            <a href="riwayat.html" class="nav-link">Riwayat</a>
+            <a href="notifikasi.html" class="nav-link">🔔</a>
+            <a href="index.html" class="ikon-bulat" title="Keluar / Login">👤</a>
+        </nav>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <a href="kategori.html" class="tombol-menu">☰</a>
+        </aside>
+
+        <main class="konten">
+            <div class="panel-besar">
+                <form action="beranda.html" class="form-grid">
+
+                    <!-- Kolom kiri: upload foto -->
+                    <div class="kolom-upload">
+                        <div class="kotak-upload">
+                            <span class="ikon-tambah">🖼️</span>
+                            <strong>Unggah Foto</strong>
+                            <input type="file" id="foto" accept="image/*" hidden>
+                            <label for="foto" class="tombol-biru">Pilih Foto</label>
+                            <small>Format JPG, PNG maksimal 5MB</small>
+                        </div>
+
+                        <div class="grup-tombol-form">
+                            <a href="beranda.html" class="tombol-putih">Batal</a>
+                            <button type="submit" class="tombol-biru">Kirim Laporan</button>
+                        </div>
+                    </div>
+
+                    <!-- Kolom kanan: input data barang -->
+                    <div class="kolom-input">
+                        <div class="grup-input">
+                            <label for="nama">Nama Barang</label>
+                            <input type="text" id="nama" placeholder="Contoh: Jam Tangan, Tumbler, Dompet">
+                        </div>
+
+                        <div class="grup-input">
+                            <label for="lokasi">Lokasi Terakhir</label>
+                            <input type="text" id="lokasi" placeholder="Contoh: SFD Tower A, LT. 1, Kantin Blok M">
+                        </div>
+
+                        <div class="grup-input">
+                            <label for="tanggal">Tanggal Ditemukan</label>
+                            <input type="date" id="tanggal">
+                        </div>
+
+                        <div class="grup-input">
+                            <label for="deskripsi">Deskripsi Barang</label>
+                            <textarea id="deskripsi" placeholder="Jelaskan detail barang secara singkat"></textarea>
+                        </div>
+
+                        <div class="grup-input">
+                            <label for="kontak">Kontak yang Bisa Dihubungi</label>
+                            <input type="text" id="kontak" placeholder="Contoh: 0875-4890-3367">
+                        </div>
+
+                        <div class="grup-input">
+                            <label for="kategori">Kategori Barang</label>
+                            <select id="kategori">
+                                <option value="">Pilih kategori barang</option>
+                                <option>Alat Makan</option>
+                                <option>Pakaian</option>
+                                <option>Dompet</option>
+                                <option>Alat Tulis Kertas</option>
+                                <option>Kartu E-Money</option>
+                                <option>Kunci Kendaraan</option>
+                                <option>Alat Elektronik</option>
+                                <option>Surat</option>
+                                <option>Kosmetik</option>
+                                <option>Uang</option>
+                                <option>Aksesoris</option>
+                            </select>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </main>
+    </div>
+
+</body>
+
+</html>
